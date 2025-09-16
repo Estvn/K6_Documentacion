@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "823975764479cc5e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f64bb31ec8a813fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38251857435340ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "7_SLEEP_K6.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7_SLEEP_K6"
+            }
+          },
+          {
+            "id": "6369a4a24d9d2809",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "8_PARAMETROS_CLI_CODIGO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "8_PARAMETROS_CLI_CODIGO"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "49b57b4691931f0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "b2f762cabc72b46d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "863a34d9d5319410",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3c3e160ca2ed3507",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dc3fc199185a18f7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "4ef2a3bd61b651fc",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e3f1f1031c7859f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "405d1e243aaf3447",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1_PRUEBAS_PERFORMANCE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 1_PRUEBAS_PERFORMANCE"
+            }
+          },
+          {
+            "id": "565daede256b4d3d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1_PRUEBAS_PERFORMANCE.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 1_PRUEBAS_PERFORMANCE"
+            }
+          },
+          {
+            "id": "279c93bd6fdb680f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "39c5caa1366c4ad4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1_PRUEBAS_PERFORMANCE.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 1_PRUEBAS_PERFORMANCE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6369a4a24d9d2809",
+  "lastOpenFiles": [
+    "7_SLEEP_K6.md",
+    "8_PARAMETROS_CLI_CODIGO.md",
+    "CODIGO/k6_video_tutorial/opcionPrueba.js",
+    "CODIGO/k6_video_tutorial/sleep.js",
+    "6_CHECKS_K6.md",
+    "5_PRIMER_SCRIPT_K6.md",
+    "CODIGO/k6_video_tutorial/variables.js",
+    "CODIGO/k6_video_tutorial/test.js",
+    "test.js",
+    "CODIGO/k6_video_tutorial",
+    "CODIGO/k6/test.js",
+    "4_SITIO_K6.md",
+    "1_PRUEBAS_PERFORMANCE.md",
+    "3_DIFERENCIAS_PRUEBAS_RENDIMIENTO_CARGA.md",
+    "2_PRUEBAS_FRONTEND_VS_BACKEND.md",
+    "0_2_LOAD_TESTING_K6.md",
+    "CODIGO/k6/app/jsons/out.json",
+    "CODIGO/k6/app/jsons",
+    "CODIGO/k6/app/screenshots/web4.png",
+    "CODIGO/k6/app/screenshots/web3.png",
+    "CODIGO/k6/app/screenshots/web2.png",
+    "CODIGO/k6/app/screenshots/web1.png",
+    "CODIGO/k6/app/screenshots",
+    "0_1_INTRODUCTION_K6.md"
+  ]
+}
